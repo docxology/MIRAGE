@@ -1,0 +1,13 @@
+track,horizon,metric,panels,loss_to_gain,gain_to_loss,both_win,both_lose,either_tie,both_shifts_negative,reversal_panel,other_panel
+symbolic,65,bits,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+symbolic,65,replicate_bits,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+symbolic,200,bits,640,466,0,174,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,rooms-80-5/maze-80-5/graph-160-10@012
+symbolic,200,replicate_bits,640,475,0,165,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,rooms-80-5/maze-80-5/graph-160-10@012
+symbolic,200,fresh_mass,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+symbolic,200,accuracy,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+visual,65,bits,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+visual,65,replicate_bits,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+visual,200,bits,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+visual,200,replicate_bits,640,637,0,3,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,rooms-160-5/maze-160-5/graph-160-10@024
+visual,200,fresh_mass,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,
+visual,200,accuracy,640,640,0,0,0,0,640,rooms-80-5/maze-80-5/graph-80-5@012,

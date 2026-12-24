@@ -1,0 +1,23 @@
+{
+  "driver_sha256": "c39d7996347a06dd59c13d1faa4983ae0a46c3da29b5090e3accf69ed8bdd9fc",
+  "encoder_sha256": "103f219190043bb18f84c9f46351f693c68c50e2c4bd8c90f9fba9d06a19d925",
+  "engine_sha256": "0e6ba48f6f6795849863587a81dc0d8713bc1b675a42d63b7982b3b11016ce0f",
+  "files": {
+    "scores.csv": {
+      "rows": 240,
+      "sha256": "5dba73e7c7930d0627866219104c2532aeba036e9356ecd68c1a1f8330e46d49"
+    },
+    "summary.csv": {
+      "rows": 80,
+      "sha256": "cc544fe88c61cb88956852b78c7095ef1ee9ae06d89a2715a615b05e0a5f4c8d"
+    }
+  },
+  "fits": 480,
+  "numpy_version": "2.4.4",
+  "observations_sha256": "427a32d2ad43a8d93716960816781f5e0f1cd6431dc05f77f78651201a36648b",
+  "prefix": 2000,
+  "schema": "mirage.neural-mask.v1",
+  "scope": "exploratory development",
+  "steps": 200,
+  "torch_version": "2.15.0"
+}

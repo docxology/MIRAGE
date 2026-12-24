@@ -1,0 +1,19 @@
+{
+  "accepted_rate": [
+    "0"
+  ],
+  "engine": "c1d8d4b12a435afb3a2400af2b5fd5368dd0524dff2bc1751563f806448782d3",
+  "exchange_status": {
+    "estimated": 23,
+    "no_feasible_swap": 1
+  },
+  "original_sha256": "1caad5e4e2e96c4f61a80a7879c9079547b1d4f1c6c7656833126a15f04b4dd5",
+  "recovered_sha256": "a98f6ad9e182d0764c33f93146c2430e5e9d4abb9f1bc12ec977a821f7f4ac8e",
+  "rejected_rates": [
+    "-1",
+    "nan",
+    "1oops",
+    "truncated"
+  ],
+  "unchanged_prefix": 6
+}

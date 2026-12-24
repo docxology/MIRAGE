@@ -1,0 +1,25 @@
+domain: research_record
+display_name: "MIRAGE experimental record"
+required_packages: [pyyaml, numpy]
+preferred_outputs: [pdf, html]
+validation_gates:
+  - frozen_node_immutability
+  - tree_acyclicity
+  - token_tree_backing
+  - evidence_hashes
+  - unique_campaign_keys
+figure_types: []
+citation_policy: generated_from_tree
+source_policy: Quantitative claims derive from pinned archived tables or verified keyed campaign results.
+review_gates: [frozen_node_immutability, complete_inventory]
+artifact_expectations:
+  - output/data/experiment_tree.json
+  - output/data/manuscript_variables.json
+  - output/MIRAGE.pdf
+  - output/REMAP-SPLICE.pdf
+benchmark_rubric:
+  name: mirage-evidence-readiness
+  dimensions:
+    - {name: token_tree_backing, weight: 1.0}
+    - {name: complete_inventory, weight: 1.0}
+    - {name: evidence_hashes, weight: 1.0}

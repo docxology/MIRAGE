@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docxology-mirage"
+version = "1.0.0"
+description = "Map Inference and Recovery in Aliased Graph Environments"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy==2.4.4","scipy==1.17.1","jax==0.9.2","jaxlib==0.9.2","torch>=2.10,<2.16","pyyaml==6.0.5"]
+
+[project.scripts]
+mirage = "mirage.cli:main"
+
+[tool.setuptools.package-data]
+mirage = ["native/*.h","native/*.cpp","native/*.inc"]
+
+[dependency-groups]
+publication = ["reportlab>=4.3,<5","pypdf>=5,<8","pymupdf>=1.25,<2"]
+dev = ["ruff", "mypy", "pytest", "pytest-cov", "types-PyYAML"]
+[tool.uv.sources]
+torch = [{index = "torch-cpu",marker = "sys_platform == 'linux'"}]
+[[tool.uv.index]]
+name = "torch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths=["tests"]
+[tool.mypy]
+ignore_missing_imports=true
+[tool.coverage.run]
+source=["mirage"]
+[tool.coverage.report]
+fail_under=90
+
+[tool.ruff]
+target-version = "py313"
+line-length = 88
+[tool.ruff.lint]
+select = ["E4","E7","E9","F"]

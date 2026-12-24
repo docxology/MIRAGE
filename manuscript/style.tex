@@ -1,0 +1,44 @@
+% Research edition. TeX Gyre ships with standard TeX Live installations.
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\usepackage{pdfpages}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\definecolor{ink}{HTML}{101010}
+\definecolor{accent}{HTML}{BE1024}
+\definecolor{muted}{HTML}{525252}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.93]
+\setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=0.91]
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\textcolor{accent}{\rule{7pt}{7pt}}\quad MIRAGE\qquad\normalfont\ttfamily\small\color{muted}COGNITIVE MAPS UNDER ALIASING}
+\fancyhead[R]{\ttfamily\small\bfseries\color{accent}Version 1.0.0}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Daniel Ari Friedman\quad /\quad Active Inference Institute\quad /\quad December 2026}
+\fancyfoot[R]{\ttfamily\bfseries\small\color{accent}\thepage}
+\renewcommand{\headrulewidth}{0.75pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\newtheorem{remark}[theorem]{Remark}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\fontsize{24pt}{27pt}\selectfont}{\textcolor{accent}{\thesection}}{0.62em}{}
+\titleformat{\subsection}{\color{accent}\sffamily\bfseries\fontsize{14pt}{16pt}\selectfont}{\textcolor{accent}{\thesubsection}}{0.55em}{}
+\titlespacing*{\section}{0pt}{0pt}{9pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\setlength{\parskip}{6pt}
+\AtBeginEnvironment{longtable}{\sffamily\small\setlength{\tabcolsep}{7pt}}
+\AtBeginDocument{\color{ink}\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,pdfauthor={Daniel Ari Friedman},pdfsubject={MIRAGE 1.0.0: cognitive maps under perceptual aliasing},pdfkeywords={cognitive maps,perceptual aliasing,spherical optimization,replay interventions}}}

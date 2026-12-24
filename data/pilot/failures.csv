@@ -1,0 +1,2 @@
+alignment_id,arm,crossings,family,input_sha256,mean_movement_error,mean_tv,poses,probe_sha256,reason,seconds,seed,split,status,study,symbols,track,updates,world
+0,logit_matched,0,historical,6da9623458cc47fd916fb6baf7c57519f255fc258a0e9e0d8ab958e05509b567,0.0051798508363413,0.04894650371493426,80,f14819ea0ba9e3b64c75f04523cbbcb8ac021c02e56351963088035d6f8dfd0b,normalization,1.0157141249947017,0,historical,numerical_failure,mechanism,9,symbolic,479,original

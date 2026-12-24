@@ -1,0 +1,16 @@
+{
+  "original-failure": {
+    "changes": [],
+    "comparable_hashes": 2,
+    "matching_fields_excluding_elapsed": 2,
+    "matching_hashes": 2,
+    "shared_non_aliases": 2
+  },
+  "pilot": {
+    "changes": [],
+    "comparable_hashes": 19,
+    "matching_fields_excluding_elapsed": 24,
+    "matching_hashes": 19,
+    "shared_non_aliases": 24
+  }
+}

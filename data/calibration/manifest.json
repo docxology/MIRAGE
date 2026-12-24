@@ -1,0 +1,26 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+  "encoder_sha256": "103f219190043bb18f84c9f46351f693c68c50e2c4bd8c90f9fba9d06a19d925",
+  "files": {
+    "navigation.csv": {
+      "rows": 19300,
+      "sha256": "4eea374e0fa8e0ce81a38c2a26591dec81aec7382b0b849c01a784ce59687f7c"
+    },
+    "scores.csv": {
+      "rows": 1200,
+      "sha256": "cde4d70aa061621366657df6062be27c2963061c6b55a7b4132d6954502ce530"
+    },
+    "support.csv": {
+      "rows": 130,
+      "sha256": "20ea0c503cbc5696f6fe68ba8b1cb47ffbb94f81c68fbb6b69d78f12900d490a"
+    }
+  },
+  "kernel_sha256": "06c929b1afe0dae13b1a1974395867f1545f4b4e6d363b3caccf43fb78776688",
+  "navigation": "all ordered non-self pairs",
+  "outcomes": "development",
+  "schema": "mirage.map.v1",
+  "scored_pairs": "all pose-action pairs",
+  "scoring_sha256": "7100c8524e0daddf530f0d1fb95c91a56aa6adf2e9f3fac8d916935549f55cc6",
+  "script_sha256": "0e621f0feb39d071b6067ea4368a1eca9435b928f5ce0dc94a75d3ad4f05dc95",
+  "source_sha256": "427a32d2ad43a8d93716960816781f5e0f1cd6431dc05f77f78651201a36648b"
+}

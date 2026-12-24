@@ -1,0 +1,63 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "MIRAGE",
+  "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+  "description": "MIRAGE is an open, reproducible study of transition learning under perceptual aliasing, combining formal optimization geometry, controlled replay and checkpoint interventions, and a verified 65-world campaign.",
+  "version": "1.0.0",
+  "datePublished": "2026-12-24",
+  "dateCreated": "2026-12-24",
+  "developmentStatus": "public release",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/docxology/MIRAGE",
+  "url": "https://github.com/docxology/MIRAGE",
+  "identifier": "https://doi.org/10.5281/zenodo.25615070",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25615069",
+    "https://doi.org/10.5281/zenodo.25615070",
+    "https://doi.org/10.5281/zenodo.25615072",
+    "https://doi.org/10.5281/zenodo.25615073",
+    "https://github.com/docxology/MIRAGE"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0001-6232-9096",
+      "givenName": "Daniel Ari",
+      "familyName": "Friedman",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Active Inference Institute"
+      }
+    }
+  ],
+  "programmingLanguage": [
+    "Python",
+    "C++17"
+  ],
+  "keywords": [
+    "cognitive maps",
+    "perceptual aliasing",
+    "clone-structured graphs",
+    "spherical optimization",
+    "mirror descent",
+    "replay interventions",
+    "reproducibility"
+  ],
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25615069",
+      "sameAs": "https://doi.org/10.5281/zenodo.25615070"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "REMAP and SPLICE: Replay and Intervention at a Shared Checkpoint",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25615072",
+      "sameAs": "https://doi.org/10.5281/zenodo.25615073"
+    }
+  ]
+}

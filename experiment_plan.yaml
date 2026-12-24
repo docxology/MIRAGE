@@ -1,0 +1,18 @@
+conditions:
+  - {name: logit, role: reference, description: "Native logit Adam"}
+  - {name: root, role: reference, description: "Signed normalized root Adam"}
+  - {name: post, role: proposed, description: "Rescale a centered direction after Adam"}
+  - {name: post_match, role: variant, description: "Match mean displacement to logits"}
+  - {name: post_shuffle, role: variant, description: "Shuffle the scales inside a row"}
+  - {name: post_shuffle_match, role: variant, description: "Shuffle scales and match mean displacement"}
+  - {name: post_unit, role: variant, description: "Unit scale regression control"}
+metrics:
+  primary: {name: fresh_mass, direction: maximize}
+  secondary: [accuracy, next_bits, multistep_bits, localization]
+baselines: [logit, root, eg, em, gru, transformer]
+ablations: [post_match, post_shuffle, post_shuffle_match, post_unit]
+protocol: >-
+  Record all slots from mirage.protocol.slots under their original study.
+  Compare final correct mass over pose-action pairs in held-out worlds.
+  Pair all five seeds within a world, then weight worlds equally by track.
+  Count failures explicitly and publish the number of eligible worlds for each comparison.

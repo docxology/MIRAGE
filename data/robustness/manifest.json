@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "data/development/endpoints.csv": "b5c4d49f6f6b42aab84791e7b0647072591acfeeb03a8ad485bd663103117f04",
+    "data/robustness/inputs/branches_analysis_endpoints.csv": "cce3408d6c5f791998daee1358b93fb16e8e7d76fe29e7bfdacf11cc037bde76",
+    "data/robustness/inputs/mechanism_raw_endpoints.csv": "a91932322c74aa21d59473de51453863a9dc3e1892876af37f97ea328d0661c3",
+    "data/robustness/inputs/mechanism_raw_status.csv": "286daff0c9f204c6d315b7429335f4fbd0b816826ec00c19048991926114e529",
+    "data/robustness/inputs/mechanism_tables_paths.csv": "4cf5f92837cefd574abee643987ad7913f39187f63cbaeb7c34e5834203e1b4a",
+    "manuscript/evidence/isolate/summary/endpoints.csv": "c1fa1c883a2c4b322227571a3f68a120ba28330045a63c61611a1c0018af28e1"
+  },
+  "outputs": {
+    "exceptions.csv": {
+      "rows": 35,
+      "sha256": "5cc764bab1e43e24c2b7442b45d50ff0dd01fd61872d102922eddc99b4cde5fb"
+    },
+    "layouts.csv": {
+      "rows": 1022,
+      "sha256": "4ea81344167c7aa8b93175961c68c4814874825188a4d563ab2e188303965232"
+    },
+    "pairs.csv": {
+      "rows": 5110,
+      "sha256": "e1b748a2bed90aac90136a8aff595728e5d9d9f0cdc95cc4dbef36e1f2fd2dfd"
+    },
+    "reweighting.csv": {
+      "rows": 71,
+      "sha256": "c3b7826e0547f3fac085ab03234f222b16de173fe556ac60ee2cc2e2b0162494"
+    },
+    "subsets.csv": {
+      "rows": 342,
+      "sha256": "af70e47e160a7fc10229702fa70bc16d863845d20eca8ac51b1c0ccadbb20d5e"
+    },
+    "summary.csv": {
+      "rows": 342,
+      "sha256": "830847b26626a842134a37ccbdfc3d3b4137ef50157cc8c8604ddf2577ea4974"
+    },
+    "weights.csv": {
+      "rows": 200,
+      "sha256": "92281b706b54bf6c756c1f63a4ba0223f4aee73ea2c50b0daade35a6c966c7bd"
+    }
+  }
+}

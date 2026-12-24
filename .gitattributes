@@ -1,0 +1,11 @@
+# Exact CSV bytes are part of the evidence, including CRLF record terminators.
+*.csv -text whitespace=cr-at-eol
+# Do not transcode the pinned numerical handoff on checkout.
+src/mirage/*.py text eol=lf
+src/mirage/native/* text eol=lf
+scripts/compute.py text eol=lf
+LICENSE text eol=lf
+scripts/transfer.py text eol=lf
+scripts/transfer.cpp text eol=lf
+data/transfer/manifest.json -text
+*.pdf binary
