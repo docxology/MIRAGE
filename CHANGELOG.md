@@ -1,5 +1,7 @@
 # Change log
 
+## Unreleased
+
 ## 1.0.0 · Public release
 
 - Promoted the locally verified RC5 engine, protocol and 650-case campaign to public version 1.0.0 with complete per-cell receipts, independent readback, archive qualification and post-qualification failure continuations.

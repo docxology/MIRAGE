@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # The committed transfer evidence is byte-level Apple Silicon output; docs/transfer.md requires the same platform and toolchain for byte comparisons.
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+          enable-cache: true
+      - name: Install locked environment
+        run: uv sync --locked --group dev
+      - name: Run tests
+        run: uv run --locked python -m pytest -q
