@@ -1,0 +1,11 @@
+paper:
+  title: "MIRAGE: Robust Generalization and Active-Inference Evaluation"
+  version: "1.0.0"
+authors:
+  - name: "Daniel Ari Friedman"
+    orcid: "0000-0001-6232-9096"
+publication:
+  release_status: "released"
+  version: "1.0.0"
+files:
+  - "README.md"

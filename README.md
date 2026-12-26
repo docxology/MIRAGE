@@ -70,6 +70,10 @@ observations, actions, poses = visual_room.walk(8193, seed=700000)
 
 See the [model guide](docs/models.md), [experiment protocol](docs/protocol.md), [offline explorer guide](docs/explorer.md), and [campaign operations](docs/campaign.md).
 
+## Standard manuscript entry point
+
+See [`docs/manuscript/README.md`](docs/manuscript/README.md) for the standard docxology entry point; the publication builder remains under [`manuscript/`](manuscript/README.md).
+
 ## Read the research edition
 
 | Question | Evidence to inspect |
