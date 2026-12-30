@@ -5,7 +5,7 @@
 *Optimization geometry, adaptive probability allocation and cognitive map learning under perceptual aliasing*
 
 **{{AUTHOR_LINE}}**  
-Version {{PAPER_VERSION}} · {{PAPER_DATE}} · DOI [{{DOI}}]({{DOI_URL}}) · [{{REPO_URL}}]({{REPO_URL}}) · License {{LICENSE}}
+Version {{PAPER_VERSION}} · {{PAPER_DATE}} · DOI [10.5281/zenodo.25615069](https://doi.org/10.5281/zenodo.25615069) · [https://github.com/docxology/MIRAGE](https://github.com/docxology/MIRAGE) · License {{LICENSE}}
 
 A learner in a room with identical doors must remember how it arrived to tell them apart. Cognitive maps in the brain similarly bind local views to latent positions and headings [@okeefe1971; @moser2008; @behrens2018], while clone-structured causal graphs (CSCGs) formalize this idea by assigning several hidden states, or clones, to one observation [@george2021; @raju2024; @nikzad2026]. Learning a transition map then requires an optimizer to specialize those clones even when several hypotheses predict the same next view.
 

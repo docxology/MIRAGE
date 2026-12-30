@@ -12,6 +12,46 @@ MANIFEST = "data/publication/inputs.json"
 ANCHOR = "d951043932e625a3bf7260dfb67375e8b4fda149a05add2b1e63352ee5502b77"
 PAPERS = ("MIRAGE", "REMAP-SPLICE")
 
+ARCHIVE = "docs/releases/v1.0.0/source-inputs.json"
+VERSION_FILE = "src/mirage/__init__.py"
+PAPER_FILES = (
+    "manuscript/00_abstract.md",
+    "manuscript/07_discussion.md",
+    "manuscript/methods/00_overview.md",
+    "manuscript/methods/07_discussion.md",
+)
+LINKS = {
+    "[{{DOI}}]({{DOI_URL}})": "[10.5281/zenodo.25615069](https://doi.org/10.5281/zenodo.25615069)",
+    "[{{COMPANION_DOI}}]({{COMPANION_DOI_URL}})": "[10.5281/zenodo.25615072](https://doi.org/10.5281/zenodo.25615072)",
+    "[{{REPO_URL}}]({{REPO_URL}})": "[https://github.com/docxology/MIRAGE](https://github.com/docxology/MIRAGE)",
+}
+
+
+def development_sources(root, published):
+    """Derive the only allowed live inputs from authenticated release bytes."""
+    archive = root / ARCHIVE
+    if archive.is_symlink() or not archive.is_file():
+        raise ValueError("missing publication source archive")
+    raw = archive.read_bytes()
+    originals = json.loads(raw)
+    if (
+        not isinstance(originals, dict)
+        or set(originals) != {VERSION_FILE, *PAPER_FILES}
+        or raw != (json.dumps(originals, indent=2) + "\n").encode()
+    ):
+        raise ValueError("unexpected publication source archive")
+    expected = published.copy()
+    for key, text in originals.items():
+        if not isinstance(text, str) or hashlib.sha256(text.encode()).hexdigest() != published[key]:
+            raise ValueError(f"publication source archive changed at {key}")
+        if key == VERSION_FILE:
+            text = text.replace('__version__ = "1.0.0"', '__version__ = "2026.12.30"')
+        else:
+            for template, link in LINKS.items():
+                text = text.replace(template, link)
+        expected[key] = hashlib.sha256(text.encode()).hexdigest()
+    return expected
+
 
 def sources(root):
     items = {}
@@ -56,12 +96,13 @@ def verify(root: Path = ROOT, papers: Path | None = None, *, recalculate=True):
     if hashlib.sha256(raw).hexdigest() != ANCHOR:
         raise ValueError("publication manifest differs from reviewed anchor")
     expected = json.loads(raw)
+    live = development_sources(root, expected["sources"])
     current = sources(root)
-    if current != expected["sources"]:
+    if current != live:
         changed = sorted(
             k
-            for k in set(current) | set(expected["sources"])
-            if current.get(k) != expected["sources"].get(k)
+            for k in set(current) | set(live)
+            if current.get(k) != live.get(k)
         )
         raise ValueError("publication inputs changed: " + ", ".join(changed[:8]))
     if papers is not None:

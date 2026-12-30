@@ -4,19 +4,13 @@
   "name": "MIRAGE",
   "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
   "description": "MIRAGE is an open, reproducible study of transition learning under perceptual aliasing, combining formal optimization geometry, controlled replay and checkpoint interventions, and a verified 65-world campaign.",
-  "version": "1.0.0",
-  "datePublished": "2026-12-24",
+  "version": "2026.12.30",
   "dateCreated": "2026-12-24",
-  "developmentStatus": "public release",
+  "developmentStatus": "active",
   "license": "https://spdx.org/licenses/MIT",
   "codeRepository": "https://github.com/docxology/MIRAGE",
   "url": "https://github.com/docxology/MIRAGE",
-  "identifier": "https://doi.org/10.5281/zenodo.25615070",
   "sameAs": [
-    "https://doi.org/10.5281/zenodo.25615069",
-    "https://doi.org/10.5281/zenodo.25615070",
-    "https://doi.org/10.5281/zenodo.25615072",
-    "https://doi.org/10.5281/zenodo.25615073",
     "https://github.com/docxology/MIRAGE"
   ],
   "author": [
@@ -60,5 +54,5 @@
       "sameAs": "https://doi.org/10.5281/zenodo.25615073"
     }
   ],
-  "dateModified": "2026-12-26"
+  "dateModified": "2026-12-30"
 }

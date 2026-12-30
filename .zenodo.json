@@ -1,6 +1,6 @@
 {
-  "title": "MIRAGE 1.0.0: Map Inference and Recovery in Aliased Graph Environments",
-  "description": "<p><strong>MIRAGE</strong> is an open, reproducible study of transition learning under perceptual aliasing. Version 1.0.0 contains the Python and C++17 source, protocol definitions, tests, manuscript sources, analysis scripts, the flagship research report and the REMAP and SPLICE methods companion.</p><p>Open-source software is licensed MIT; the publications are licensed CC-BY-4.0. The verified local 650-case campaign passed strict verification, archive qualification and independent local readback; a separately preserved 382-case cloud archive remains partial evidence and no cloud receipt is claimed.</p>",
+  "title": "MIRAGE: Map Inference and Recovery in Aliased Graph Environments",
+  "description": "<p><strong>MIRAGE</strong> is an open, reproducible study of transition learning under perceptual aliasing. The archived 1.0.0 release contains the Python and C++17 source, protocol definitions, tests, manuscript sources, analysis scripts, the flagship research report and the REMAP and SPLICE methods companion.</p><p>Open-source software is licensed MIT; the publications are licensed CC-BY-4.0. The verified local 650-case campaign passed strict verification, archive qualification and independent local readback; a separately preserved 382-case cloud archive remains partial evidence and no cloud receipt is claimed.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -19,8 +19,7 @@
     "replay interventions",
     "reproducibility"
   ],
-  "version": "1.0.0",
-  "publication_date": "2026-12-24",
+  "version": "2026.12.30",
   "access_right": "open",
   "language": "eng",
   "related_identifiers": [

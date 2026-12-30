@@ -23,6 +23,10 @@ The historical audit, the preserved 382-case partial cloud archive, and the fres
 | [REMAP](docs/remap.md) | Replay Experiments on Movement Allocation Policies. Preserve movement amounts while changing destinations or timing. |
 | [SPLICE](docs/splice.md) | State and Parameter-Level Interventions for Causal Experiments. Branch checkpoints and exchange state components. |
 
+Development uses **2026.12.30**. Cite the exact revision for unreleased
+source changes. The [publication record](docs/releases/v1.0.0.md) retains the
+issued versions and identifiers for both papers.
+
 ## What is in version 1.0.0
 
 Version 1.0.0 promotes the locally verified RC5 engine, protocol and 650-case campaign to a public, citable release. Both reports were substantially expanded: the flagship **MIRAGE** adds a 26-entry scholarly bibliography, automatic IEEE-style citations, numbered sections and equations, formal definitions and propositions, a discussion and limitations section, additional held-out contrasts, secondary endpoints, and a reproducibility and author-contributions statement. The companion **REMAP and SPLICE** adds formal replay and feasibility definitions, a capacity proposition, a synthesis of intervention results, a discussion of causal limits and open problems, and a matching reference list. Both PDFs carry final DOI-bearing cover pages, graphical abstracts, and running headers for version 1.0.0.

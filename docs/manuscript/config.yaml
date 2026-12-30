@@ -1,8 +1,8 @@
 paper:
   title: MIRAGE
   subtitle: Map Inference and Recovery in Aliased Graph Environments
-  version: "1.0.0"
-  date: "2026-12-24"
+  version: "2026.12.30"
+  date: ""
 authors:
   - name: Daniel Ari Friedman
     orcid: 0000-0001-6232-9096
@@ -13,10 +13,10 @@ keywords:
   - optimization geometry
   - reproducible research
 publication:
-  journal: "MIRAGE public release"
+  journal: "MIRAGE development summary"
+  release_status: "unreleased"
+  intended_version: "2026.12.30"
   repository_url: "https://github.com/docxology/MIRAGE"
-  concept_doi: "10.5281/zenodo.25615069"
-  version_doi: "10.5281/zenodo.25615070"
   license: "CC-BY-4.0"
 files:
   - 00_abstract.md
