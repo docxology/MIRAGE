@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use MIRAGE, its intervention methods, or its publications, please cite the archival records below."
+message: "For the development source, cite the exact revision. For published results, use the archived paper citations below."
 title: "MIRAGE: Map Inference and Recovery in Aliased Graph Environments"
 type: software
 authors:
@@ -10,9 +10,7 @@ authors:
 repository-code: "https://github.com/docxology/MIRAGE"
 url: "https://github.com/docxology/MIRAGE"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-24"
-doi: "10.5281/zenodo.25615070"
+version: "2026.12.30"
 abstract: "MIRAGE is an open, reproducible study of transition learning under perceptual aliasing, combining formal optimization geometry, controlled replay and checkpoint interventions, and a verified 65-world campaign. Version 1.0.0 includes the flagship report, the REMAP and SPLICE methods companion, source code and evidence summaries."
 keywords:
   - cognitive maps

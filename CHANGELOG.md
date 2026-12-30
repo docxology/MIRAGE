@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## [2026.12.30] (planned)
+
+- Use a calendar version for development and keep the 1.0.0 publication
+  metadata with its release notes.
+- Make the paper links usable directly in the Markdown sources. The rendered
+  references still point to the same concept records and repository.
+
 ## 1.0.0 · Public release
 
 - Promoted the locally verified RC5 engine, protocol and 650-case campaign to public version 1.0.0 with complete per-cell receipts, independent readback, archive qualification and post-qualification failure continuations.

@@ -1,0 +1,52 @@
+{
+  "title": "MIRAGE 1.0.0: Map Inference and Recovery in Aliased Graph Environments",
+  "description": "<p><strong>MIRAGE</strong> is an open, reproducible study of transition learning under perceptual aliasing. Version 1.0.0 contains the Python and C++17 source, protocol definitions, tests, manuscript sources, analysis scripts, the flagship research report and the REMAP and SPLICE methods companion.</p><p>Open-source software is licensed MIT; the publications are licensed CC-BY-4.0. The verified local 650-case campaign passed strict verification, archive qualification and independent local readback; a separately preserved 382-case cloud archive remains partial evidence and no cloud receipt is claimed.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "affiliation": "Active Inference Institute",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ],
+  "keywords": [
+    "cognitive maps",
+    "perceptual aliasing",
+    "clone-structured graphs",
+    "spherical optimization",
+    "mirror descent",
+    "replay interventions",
+    "reproducibility"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-24",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25615069",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25615070",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25615072",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25615073",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    }
+  ]
+}

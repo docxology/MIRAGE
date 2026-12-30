@@ -1,5 +1,6 @@
 """A table, caption, paper or manifest change must stop a fixed release."""
 
+import json
 from pathlib import Path
 import runpy
 import shutil
@@ -16,6 +17,9 @@ def test_each_published_input_is_bound(tmp_path):
             tmp_path / folder,
             ignore=shutil.ignore_patterns("__pycache__"),
         )
+    archive = tmp_path / GATE["ARCHIVE"]
+    archive.parent.mkdir(parents=True)
+    shutil.copyfile(ROOT / GATE["ARCHIVE"], archive)
     verify = GATE["verify"]
     assert verify(tmp_path, recalculate=False) > 100
     derived = [
@@ -26,6 +30,8 @@ def test_each_published_input_is_bound(tmp_path):
     assert len(derived) == 7
     for path in [
         *derived,
+        tmp_path / GATE["VERSION_FILE"],
+        *(tmp_path / key for key in GATE["PAPER_FILES"]),
         tmp_path / "data/transfer/observations.csv",
         tmp_path / "scripts/printbook/transfer_pages.py",
         tmp_path / "manuscript/03_results.md",
@@ -36,6 +42,16 @@ def test_each_published_input_is_bound(tmp_path):
         with pytest.raises(ValueError, match="publication"):
             verify(tmp_path, recalculate=False)
         path.write_bytes(original)
+    inputs = json.loads(archive.read_bytes())
+    for key, value in inputs.items():
+        corrupt = {**inputs, key: value + "!"}
+        archive.write_text(json.dumps(corrupt, indent=2) + "\n")
+        with pytest.raises(ValueError, match="publication source archive changed"):
+            verify(tmp_path, recalculate=False)
+    archive.unlink()
+    with pytest.raises(ValueError, match="missing publication"):
+        verify(tmp_path, recalculate=False)
+    shutil.copyfile(ROOT / GATE["ARCHIVE"], archive)
     assert verify(tmp_path, recalculate=False) > 100
 
 

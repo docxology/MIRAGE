@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use MIRAGE, its intervention methods, or its publications, please cite the archival records below."
+title: "MIRAGE: Map Inference and Recovery in Aliased Graph Environments"
+type: software
+authors:
+  - given-names: "Daniel Ari"
+    family-names: "Friedman"
+    orcid: "https://orcid.org/0000-0001-6232-9096"
+    affiliation: "Active Inference Institute"
+repository-code: "https://github.com/docxology/MIRAGE"
+url: "https://github.com/docxology/MIRAGE"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25615070"
+abstract: "MIRAGE is an open, reproducible study of transition learning under perceptual aliasing, combining formal optimization geometry, controlled replay and checkpoint interventions, and a verified 65-world campaign. Version 1.0.0 includes the flagship report, the REMAP and SPLICE methods companion, source code and evidence summaries."
+keywords:
+  - cognitive maps
+  - perceptual aliasing
+  - clone-structured graphs
+  - spherical optimization
+  - mirror descent
+  - replay interventions
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "MIRAGE: Map Inference and Recovery in Aliased Graph Environments"
+  authors:
+    - given-names: "Daniel Ari"
+      family-names: "Friedman"
+      orcid: "https://orcid.org/0000-0001-6232-9096"
+      affiliation: "Active Inference Institute"
+  year: 2026
+  journal: "Zenodo"
+  doi: "10.5281/zenodo.25615069"
+  url: "https://doi.org/10.5281/zenodo.25615069"
+  license: "CC-BY-4.0"

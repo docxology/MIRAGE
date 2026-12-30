@@ -5,7 +5,7 @@
 *Replay Experiments on Movement Allocation Policies and State and Parameter-Level Interventions for Causal Experiments*
 
 **{{AUTHOR_LINE}}**  
-Version {{PAPER_VERSION}} · {{PAPER_DATE}} · DOI [{{COMPANION_DOI}}]({{COMPANION_DOI_URL}}) · [{{REPO_URL}}]({{REPO_URL}}) · License {{LICENSE}}
+Version {{PAPER_VERSION}} · {{PAPER_DATE}} · DOI [10.5281/zenodo.25615072](https://doi.org/10.5281/zenodo.25615072) · [https://github.com/docxology/MIRAGE](https://github.com/docxology/MIRAGE) · License {{LICENSE}}
 
 Suppose two transition learners start with identical probabilities. One soon spends its updates changing frequently used rows. The other pushes more strongly toward alternatives that currently have tiny probabilities. A difference in final performance could arise from which rows changed, what happened inside each row, or how these choices interacted with training history [@george2021; @lazaro2026].
 
